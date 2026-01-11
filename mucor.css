@@ -1,0 +1,79 @@
+/* RESET DE BASE */
+*{
+  box-sizing: border-box;
+}
+
+/* BODY */
+body{
+  background-color: #f2f2f2;   /* fond clair */
+  color: #111;                 /* texte foncé lisible */
+  font-family: Arial, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header{
+  background: black;
+  padding: 15px;
+  text-align: center;
+}
+
+h1{
+  color: pink;
+  font-size: 24px;
+}
+
+/* CONTENU */
+main{
+  width: 90%;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* SECTIONS */
+section{
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #ccc;
+}
+
+/* MENU */
+.menu{
+  background: rgba(0,0,0,0.05);
+  padding: 15px;
+  border-radius: 12px;
+}
+
+/* LISTES */
+li{
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+/* TITRES */
+h2{
+  font-size: 20px;
+  color: #000;
+}
+
+/* HERO */
+.hero{
+  font-size: 28px;
+  color: white;
+}
+
+/* IMAGES RESPONSIVE */
+img{
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* FOOTER */
+footer{
+  background: black;
+  color: pink;
+  padding: 10px;
+  text-align: center;
+}
